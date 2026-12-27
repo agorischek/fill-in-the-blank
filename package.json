@@ -37,6 +37,9 @@
     "random"
   ],
   "overrides": {
+    "badge-roll": {
+      "glob": "^14.0.6"
+    },
     "yaml": "1.10.3"
   }
 }
